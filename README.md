@@ -82,9 +82,3 @@ This is the core of Redis, not all of it. Missing:
 - **SCAN** is non-incremental: it returns all matching keys in one pass with
   cursor 0. Correct for clients that loop until cursor 0, but not a true
   incremental cursor.
-
-## Tests
-
-`test_resp2.py` and `test_advanced.py` exercise the server with `redis-py`
-(RESP2 + RESP3). `nodeclient/test.js` cross-verifies with `node-redis`.
-Combined: 70 redis-py checks + 17 node-redis checks, all passing.
