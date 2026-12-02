@@ -4,7 +4,7 @@ import (
 	"flag"
 	"log"
 
-	"github.com/vedadiyan/zenith/server"
+	"github.com/vedadiyan/vedis/server"
 )
 
 func main() {

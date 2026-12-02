@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/vedadiyan/zenith/store"
+	"github.com/vedadiyan/vedis/store"
 )
 
 func cmdDel(c *Conn, args []string) {

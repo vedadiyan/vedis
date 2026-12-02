@@ -5,8 +5,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/vedadiyan/zenith/resp"
-	"github.com/vedadiyan/zenith/store"
+	"github.com/vedadiyan/vedis/resp"
+	"github.com/vedadiyan/vedis/store"
 )
 
 var connCounter uint64

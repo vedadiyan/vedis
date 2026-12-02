@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/vedadiyan/zenith/store"
+	"github.com/vedadiyan/vedis/store"
 )
 
 func cmdZAdd(c *Conn, args []string) {

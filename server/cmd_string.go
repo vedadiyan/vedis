@@ -4,7 +4,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/vedadiyan/zenith/store"
+	"github.com/vedadiyan/vedis/store"
 )
 
 func cmdSet(c *Conn, args []string) {
