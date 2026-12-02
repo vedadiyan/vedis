@@ -1,4 +1,4 @@
-# zenith
+# vedis
 
 A Redis-protocol-compatible in-memory server written in Go. It speaks both
 **RESP2** and **RESP3** and works with standard Redis client libraries
@@ -7,8 +7,8 @@ A Redis-protocol-compatible in-memory server written in Go. It speaks both
 ## Run
 
 ```bash
-go build -o zenith .
-./zenith --addr :6379
+go build -o vedis .
+./vedis --addr :6379
 ```
 
 Then point any Redis client at it:

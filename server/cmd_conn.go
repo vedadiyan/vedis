@@ -62,7 +62,7 @@ func cmdHello(c *Conn, args []string) {
 	// Reply is a map of server fields.
 	c.w.MapHeader(7)
 	c.w.Bulk("server")
-	c.w.Bulk("zenith")
+	c.w.Bulk("vedis")
 	c.w.Bulk("version")
 	c.w.Bulk("7.4.0")
 	c.w.Bulk("proto")

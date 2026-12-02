@@ -4,7 +4,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/vedadiyan/zenith/store"
+	"github.com/vedadiyan/vedis/store"
 )
 
 const numDBs = 16

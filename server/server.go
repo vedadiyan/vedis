@@ -21,7 +21,7 @@ func (s *Server) ListenAndServe() error {
 	if err != nil {
 		return err
 	}
-	log.Printf("zenith listening on %s", s.addr)
+	log.Printf("vedis listening on %s", s.addr)
 	for {
 		nc, err := ln.Accept()
 		if err != nil {
